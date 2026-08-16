@@ -1,0 +1,857 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:layout_marginEnd="2dp"
+     android:layout_marginTop="2dp"
+     android:layout_marginStart="2dp">
+     
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:visibility="gone"
+         android:layout_marginTop="2dp"
+         android:id="@+id/awdawd">
+
+        <LinearLayout
+             android:layout_height="30dp"
+             android:layout_width="wrap_content"
+             android:paddingEnd="10dp"
+             android:background="@drawable/cornertop"
+             android:orientation="horizontal"
+             android:visibility="gone"
+             android:paddingStart="10dp">
+
+            <TextView
+                 android:layout_height="match_parent"
+                 android:layout_width="match_parent"
+                 android:visibility="visible"
+                 android:gravity="center"
+                 android:fontFamily="@font/kentos"
+                 android:textSize="13sp"
+                 android:textColor="@color/white"
+                 android:layout_marginStart="5dp"
+                 android:id="@+id/texttag"
+                 android:text="@string/SafeMode" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:visibility="visible"
+         android:layout_below="@id/awdawd"
+         android:gravity="center|top"
+         android:orientation="vertical"
+         android:paddingBottom="30dp"
+         android:layout_marginTop="5dp"
+         android:id="@+id/hackkkk">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center_horizontal"
+             android:orientation="vertical">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="horizontal">
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal"
+                 android:layout_marginTop="15dp">
+
+               
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:fontFamily="@font/kentos"
+                     android:textSize="25sp"
+                     android:textColor="@color/blazered"
+                     android:layout_marginStart="0.1dp"
+                     android:textStyle="bold"
+                     android:text="Safe-Cheat-Btrack" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="horizontal">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="16sp"
+                     android:textColor="@android:color/darker_gray"
+                     android:text="     Installed" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="16sp"
+                     android:textColor="@android:color/black"
+                     android:layout_marginStart="8dp"
+                     android:text="3.9 (r77-3.9)"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="horizontal">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="16sp"
+                     android:textColor="@android:color/darker_gray"
+                     android:text="     Status" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:id="@+id/safe_txt"
+                     android:textSize="16sp"
+                     android:textColor="@color/green"
+                     android:layout_marginStart="8dp"
+                     android:text="Safe"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+            
+                <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="horizontal">
+                 
+                 <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="16sp"
+                     android:textColor="@android:color/darker_gray"
+                     android:text="     Device" />
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="14sp"
+                 android:textColor="@android:color/black"
+                 android:layout_marginStart="8dp"
+                 android:id="@+id/deviceInfoTextView"
+                 android:text="null"
+                 android:textStyle="bold" />
+                   </LinearLayout>
+                   
+                   
+                   
+                         	      <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="horizontal">
+                 
+                     
+                 <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="16sp"
+                     android:paddingRight="8dp"
+                     android:textColor="@android:color/darker_gray"
+                     android:text="     Subscription" />
+
+    <TextView
+        android:id="@+id/tv_d"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00"
+        android:textSize="14sp"
+        android:textColor="#FF212A3B"
+        android:textStyle="bold"
+        android:padding="0dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="d "
+        android:textSize="10sp"
+        android:textColor="#099000"
+        android:padding="0dp" />
+
+    <TextView
+        android:id="@+id/tv_h"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00"
+        android:textSize="14sp"
+        android:textColor="#FF212A3B"
+        android:textStyle="bold"
+        android:padding="0dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="h "
+        android:textSize="10sp"
+        android:textColor="#099000"
+        android:padding="0dp" />
+
+    <TextView
+        android:id="@+id/tv_m"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00"
+        android:textSize="14sp"
+        android:textColor="#FF212A3B"
+        android:textStyle="bold"
+        android:padding="0dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="m "
+        android:textSize="10sp"
+        android:textColor="#099000"
+        android:padding="0dp" />
+
+    <TextView
+        android:id="@+id/tv_s"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00"
+        android:textSize="14sp"
+        android:textColor="#FF212A3B"
+        android:textStyle="bold"
+        android:padding="0dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="s"
+        android:textSize="10sp"
+        android:textColor="#099000"
+        android:padding="0dp" />
+
+        </LinearLayout>
+        
+  
+   </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="0.0dip"
+             android:layout_width="wrap_content"
+             android:orientation="horizontal"
+             android:layout_weight="1.0">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:layout_marginEnd="15.0dip">
+
+                <com.google.android.material.button.MaterialButton
+                     android:layout_height="wrap_content"
+                     android:layout_width="170.0dip"
+                     app:icon="@drawable/play"
+                     android:fontFamily="@font/kentos"
+                     android:textSize="17sp"
+                     app:iconTint="@color/green"
+                     android:textColor="@color/green"
+                     style="@style/Theme.CheatUIDev.MainActivity.ActionButton"
+                     android:id="@+id/play"
+                     android:text="PLAY" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="170.0dip">
+
+                <com.google.android.material.button.MaterialButton
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     app:icon="@drawable/ic_turn"
+                     android:fontFamily="@font/kentos"
+                     android:textSize="17sp"
+                     app:iconTint="#FF5722"
+                     android:textColor="#FF5722"
+                     style="@style/Theme.CheatUIDev.MainActivity.ActionButton"
+                     android:id="@+id/hiderecord"
+                     android:text="HIDE REC" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content">
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:visibility="gone"
+             android:textAppearance="?textAppearanceSubtitle1"
+             android:ellipsize="end"
+             android:paddingVertical="8.0dip"
+             android:textSize="20.0sp"
+             android:textColor="@color/black"
+             android:text="Social (3)"
+             android:textStyle="bold" />
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:visibility="gone"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="4.0dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/ic_fb"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:text="Facebook" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrfacebook"
+                     android:text="com.facebook.katana" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:visibility="gone"
+                 android:textSize="9.0sp"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallFb"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:visibility="gone"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="4.0dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/ic_tw"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center"
+                 android:id="@+id/socialtw" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:id="@+id/social2"
+                     android:text="Twitter" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrtwitter"
+                     android:text="com.twitter.android" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallTwitter"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:visibility="gone"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="4.0dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/gplay"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center"
+                 android:id="@+id/socialgplay" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:id="@+id/social3"
+                     android:text="Google Play" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrtgplay"
+                     android:text="play.google.com" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallGplay"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             app:icon="@drawable/fan"
+             android:fontFamily="@font/kentos"
+             android:textSize="17sp"
+             app:iconTint="#03A9F4"
+             android:textColor="#03A9F4"
+             style="@style/Theme.CheatUIDev.MainActivity.ActionButton"
+             android:gravity="center"
+             android:id="@+id/FixObb"
+             android:text=" Fix Obb Error" />
+
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="4.0dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/circlebgmi"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:fontFamily="@font/kentos"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:text="PUBGM India" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrindia"
+                     android:text="com.pubg.imobile" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:fontFamily="@font/kentos"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallBgmi"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="4.0dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/circlegl"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center"
+                 android:id="@+id/icon2" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:fontFamily="@font/kentos"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:id="@+id/title2"
+                     android:text="PUBGM Global" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrGlobal"
+                     android:text="com.tencent.ig" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:fontFamily="@font/kentos"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallGlobal"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="4.0dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/krcircle"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center"
+                 android:id="@+id/icon3" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:fontFamily="@font/kentos"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:id="@+id/title3"
+                     android:text="PUBGM Korea" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrKorea"
+                     android:text="com.pubg.krmobile" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:fontFamily="@font/kentos"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallKR"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="4.0dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/circlevn"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center"
+                 android:id="@+id/icon4" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:fontFamily="@font/kentos"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:id="@+id/title4"
+                     android:text="PUBGM Vietnam" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrVNG"
+                     android:text="com.vng.pubgmobile" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:fontFamily="@font/kentos"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallVNG"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="10dip"
+             android:paddingTop="4.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/circletw"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center"
+                 android:id="@+id/icon5" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:fontFamily="@font/kentos"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:id="@+id/title5"
+                     android:text="PUBGM Taiwan" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrTW"
+                     android:text="com.rekoo.pubgm" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:fontFamily="@font/kentos"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallTW"
+                 android:text="@string/menu" />
+
+        </LinearLayout>
+
+             <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="fill_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingBottom="10dip"
+             android:paddingTop="0.0dip">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                 android:layout_height="@dimen/game_icon_size_normal"
+                 android:layout_width="@dimen/game_icon_size_normal"
+                 android:src="@drawable/tw"
+                 app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                 android:layout_gravity="center"
+                 android:id="@+id/icon6" />
+
+            <Space
+                 android:layout_height="0.0dip"
+                 android:layout_width="10.0dip"
+                 android:layout_gravity="center_vertical" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0.0dip"
+                 android:orientation="vertical"
+                 android:layout_weight="1.0">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="fill_parent"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                     android:fontFamily="@font/kentos"
+                     android:textColor="@color/black"
+                     android:singleLine="true"
+                     android:maxLines="1"
+                     android:id="@+id/title6"
+                     android:text="Twitter" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                     android:id="@+id/vrTr"
+                     android:text="com.twitter.android" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="100.0dip"
+                 android:textSize="9.0sp"
+                 android:fontFamily="@font/kentos"
+                 android:textColor="#FF212A3B"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/InstallTR"
+                 android:text="@string/menu" />
+
+
+         </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

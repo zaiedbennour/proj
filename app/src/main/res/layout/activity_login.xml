@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Top Spinners -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:gravity="center_vertical">
+
+        <!-- Mode Spinner -->
+        <com.skydoves.powerspinner.PowerSpinnerView
+            android:id="@+id/mode_spinner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:padding="10dp"
+            android:textSize="14.5sp"
+            android:textColor="#000"
+            android:gravity="center"
+            android:hint="Mode"
+            android:textColorHint="#000"
+            android:textStyle="bold"
+            android:fontFamily="@font/kentos"
+            app:spinner_arrow_gravity="start"
+            app:spinner_arrow_animate="true"
+            app:spinner_arrow_padding="8dp"
+            app:spinner_arrow_tint="#000"
+            app:spinner_divider_size="0.25dp"
+            app:spinner_divider_show="true"
+            app:spinner_divider_color="#000"
+            app:spinner_popup_animation="dropdown"
+            app:spinner_popup_background="@drawable/custom_border_input1"
+            app:spinner_popup_elevation="5dp"
+            app:spinner_popup_focusable="true"
+            app:spinner_item_height="40dp"
+            app:spinner_item_array="@array/mode_options"
+            app:spinner_preference_name="mode" />
+
+        <!-- Language Spinner -->
+        <com.skydoves.powerspinner.PowerSpinnerView
+            android:id="@+id/bahasa"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:padding="10dp"
+            android:textSize="14.5sp"
+            android:textColor="#000"
+            android:gravity="center"
+            android:hint="@string/english"
+            android:textColorHint="#000"
+            android:textStyle="bold"
+            android:fontFamily="@font/kentos"
+            app:spinner_arrow_gravity="end"
+            app:spinner_arrow_animate="true"
+            app:spinner_arrow_padding="8dp"
+            app:spinner_arrow_tint="#000"
+            app:spinner_divider_size="0.25dp"
+            app:spinner_divider_show="true"
+            app:spinner_divider_color="#000"
+            app:spinner_popup_animation="dropdown"
+            app:spinner_popup_background="@drawable/custom_border_input1"
+            app:spinner_popup_elevation="5dp"
+            app:spinner_popup_focusable="true"
+            app:spinner_item_height="40dp"
+            app:spinner_item_array="@array/bahasa"
+            app:spinner_preference_name="country" />
+
+    </LinearLayout>
+
+    <!-- Logo -->
+    <LinearLayout
+        android:id="@+id/wmms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="130dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/ic_tumn" />
+    </LinearLayout>
+
+    <!-- Login Section -->
+    <LinearLayout
+        android:id="@+id/loginss"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/wmms"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/logtv3"
+            android:textSize="15sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/kentos"
+            android:textAppearance="?android:attr/textAppearanceMedium" />
+
+        <!-- Password Layout (fixed) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:hint="Password"
+            app:boxStrokeColor="@color/black"
+            app:boxStrokeWidth="1dp"
+            app:boxStrokeWidthFocused="1dp"
+            app:hintTextColor="@color/black">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/textPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textCursorDrawable="@drawable/cursor"
+                android:inputType="textVisiblePassword"
+                android:visibility="gone" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/error_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="30dp"
+            android:textColor="@android:color/holo_red_light"
+            android:visibility="gone" />
+
+        <!-- Username Layout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/email_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:hint="Email"
+            app:boxStrokeColor="@color/black"
+            app:boxStrokeWidth="1dp"
+            app:boxStrokeWidthFocused="1dp"
+            app:hintTextColor="@color/black"
+            app:endIconMode="custom"
+            app:endIconDrawable="@drawable/ic_paste"
+            app:endIconTint="@color/black">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/textUsername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textCursorDrawable="@drawable/cursor"
+                android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/error_username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="30dp"
+            android:textColor="@android:color/holo_red_light"
+            android:visibility="gone" />
+
+        <!-- Remember Me + Reset Key -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <CheckBox
+                android:id="@+id/remember_me_checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-7dp"
+                android:buttonTint="@color/button"
+                android:text="Remember me"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/reset_key_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:text="Reset Key?"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+        <!-- Login Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/loginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="5dp"
+            android:text="@string/login"
+            android:textSize="15sp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/kentos"
+            android:backgroundTint="@color/blazered"
+            app:shapeAppearanceOverlay="@style/ButtonShape" />
+
+    </LinearLayout>
+
+    <!-- Bottom Copyright -->
+    <LinearLayout
+        android:id="@+id/bottomcopyright"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="40dp"
+        android:gravity="bottom|center"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/kentos"
+            android:text="@string/don_t_have_key"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/registerText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:fontFamily="@font/kentos"
+            android:text="@string/activity_login_registerText_text"
+            android:textColor="@color/button"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</RelativeLayout>

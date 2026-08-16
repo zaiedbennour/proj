@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginStart="10dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginEnd="10dp"
+    android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+
+            <LinearLayout
+                android:id="@+id/progiless"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp">
+
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1.1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="5dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/rootext"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/kentos"
+                            android:text="@string/super_user_granted"
+                            android:textColor="@color/black"
+                            android:textSize="25sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="visible"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/kentos"
+                            android:text="Licence :"
+                            android:textColor="@color/gray"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/username"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:fontFamily="@font/kentos"
+                            android:text="null"
+                            android:textColor="@color/black"
+                            android:textSize="15sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="visible"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/kentos"
+                            android:text="@string/account_type"
+                            android:textColor="@color/gray"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/leveluser"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:fontFamily="@font/kentos"
+                            android:text="null"
+                            android:textColor="@color/black"
+                            android:textSize="15sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_setting"
+                            android:tint="#FF9800"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Import/Export Settings"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="#FF9800"
+                            android:layout_marginStart="8dp" />
+                    </LinearLayout>
+                
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_width="fill_parent"
+                        android:layout_height="0.0dip"
+                        android:layout_weight="1.0">
+                        <LinearLayout
+                            android:layout_width="106dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="10.0dip">
+                            <com.google.android.material.button.MaterialButton
+                                android:textColor="@color/black"
+                                android:id="@+id/savesetting"
+                                android:text="IMPORT"
+                                android:gravity="center"
+                                app:iconGravity="textStart"
+                                app:iconPadding="8dp"
+                                app:icon="@drawable/file_import"
+                                app:iconTint="#FF5722"
+                                style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_marginEnd="10.0dip"
+                            android:layout_width="106dp"
+                            android:layout_height="wrap_content">
+                            <com.google.android.material.button.MaterialButton
+                                android:textColor="@color/black"
+                                android:id="@+id/exportsetting"
+                                android:text="EXPORT"
+                                android:gravity="center"
+                                app:iconGravity="textStart"
+                                app:iconPadding="8dp"
+                                app:icon="@drawable/file_export"
+                                app:iconTint="#FF5722"
+                                style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="106dp"
+                            android:layout_height="wrap_content">
+                            <com.google.android.material.button.MaterialButton
+                                android:textColor="@color/black"
+                                android:id="@+id/resetsetting"
+                                android:text="RESET"
+                                android:gravity="center"
+                                app:iconGravity="textStart"
+                                app:iconPadding="8dp"
+                                app:icon="@drawable/file_reset"
+                                app:iconTint="#FF5722"
+                                style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="5dp"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/esp"
+                    android:tint="#FF9800" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Esp Adjustment Settings"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FF9800"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+        
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="0.0dip"
+                android:layout_weight="1.0">
+                <LinearLayout
+                    android:layout_width="165dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10.0dip">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/esp64"
+                        android:text="64 BIT GAME"
+                        android:textColor="#FF5722"
+                        android:gravity="center"
+                        app:icon="@drawable/d64bit"
+                        app:iconTint="#FF5722"
+                        app:iconGravity="textStart"
+                        app:iconPadding="8dp"
+                        style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="165dp"
+                    android:layout_height="wrap_content">
+                    <com.google.android.material.button.MaterialButton
+                        android:textColor="@color/black"
+                        android:id="@+id/esp32"
+                        android:text="32 BIT GAME"
+                        android:gravity="center"
+                        app:iconGravity="textStart"
+                        app:iconPadding="8dp"
+                        app:icon="@drawable/d32bit"
+                        app:iconTint="@color/black"
+                        style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                </LinearLayout>
+
+            </LinearLayout>
+        
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="0.0dip"
+                android:layout_weight="1.0">
+                <LinearLayout
+                    android:layout_width="165dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10.0dip">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/system"
+                        android:text="System Mode"
+                        android:textColor="#FF5722"
+                        android:gravity="center"
+                        app:icon="@drawable/systemmode"
+                        app:iconTint="#FF5722"
+                        app:iconGravity="textStart"
+                        app:iconPadding="8dp"
+                        style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="165dp"
+                    android:layout_height="wrap_content">
+                    <com.google.android.material.button.MaterialButton
+                        android:textColor="@color/black"
+                        android:id="@+id/kernel"
+                        android:text="Kernel Mode"
+                        android:gravity="center"
+                        app:iconGravity="textStart"
+                        app:iconPadding="8dp"
+                        app:icon="@drawable/kernelmode"
+                        app:iconTint="@color/black"
+                        style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                </LinearLayout>
+
+            </LinearLayout>
+        
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="0.0dip"
+                android:layout_weight="1.0">
+                <LinearLayout
+                    android:layout_width="165dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10.0dip">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/espsafe"
+                        android:text="@string/safe_"
+                        android:textColor="#FF5722"
+                        android:gravity="center"
+                        app:icon="@drawable/safe_mode"
+                        app:iconTint="#FF5722"
+                        app:iconGravity="textStart"
+                        app:iconPadding="8dp"
+                        style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="165dp"
+                    android:layout_height="wrap_content">
+                    <com.google.android.material.button.MaterialButton
+                        android:textColor="@color/black"
+                        android:id="@+id/espunsafe"
+                        android:text="@string/unsafe"
+                        android:gravity="center"
+                        app:iconGravity="textStart"
+                        app:iconPadding="8dp"
+                        app:icon="@drawable/unsafe_mode"
+                        app:iconTint="@color/black"
+                        style="@style/Theme.CheatUIDev.MainActivity.ActionButton" />
+                </LinearLayout>
+
+            </LinearLayout>
+            <!-- Other Menu -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="5dp"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/byphead"
+                    android:tint="#8BC34A" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bypass Execution Mode"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#8BC34A"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="4.0dip"
+                android:paddingBottom="4.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_gravity="center"
+                    android:id="@+id/bypexe"
+                    android:layout_width="@dimen/game_icon_size_normal"
+                    android:layout_height="@dimen/game_icon_size_normal"
+                    android:src="@drawable/byplogo"
+                    app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle" />
+                <Space
+                    android:layout_gravity="center_vertical"
+                    android:layout_width="10.0dip"
+                    android:layout_height="0.0dip" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0">
+                    <TextView
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                        android:id="@+id/byptxt"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Bypass Mode"
+                        android:textColor="@color/black"
+                        android:maxLines="1"
+                        android:singleLine="true" />
+                    <TextView
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                        android:id="@+id/vrtgplay"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Select Bypass Mode" />
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/bypexecute"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MANUAL"
+                    android:textColor="@color/white"
+                    android:textSize="9.0sp"
+                    android:gravity="center"
+                    app:icon="@drawable/bypoff"
+                    app:iconTint="@color/white"
+                    app:iconGravity="textStart"
+                    app:iconPadding="8dp"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    app:backgroundTint="#FF5722" />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+</RelativeLayout>

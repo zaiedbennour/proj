@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="8dp"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_background"
+    android:layout_width="140dp"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/twitterOption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Twitter"
+        android:textSize="14sp"
+        android:padding="6dp"
+        android:background="@drawable/button_select2"
+        android:textColor="@color/black"
+        android:drawableStart="@drawable/tw"
+        android:drawablePadding="6dp" />
+
+    <TextView
+        android:id="@+id/facebookOption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Facebook"
+        android:textSize="14sp"
+        android:padding="6dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/button_select2"
+        android:textColor="@color/black"
+        android:drawableStart="@drawable/fb"
+        android:drawablePadding="6dp" />
+
+    <TextView
+        android:id="@+id/emailOption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:textSize="14sp"
+        android:padding="6dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/button_select2"
+        android:textColor="@color/black"
+        android:drawableStart="@drawable/mail"
+        android:drawablePadding="6dp" />
+
+    <TextView
+        android:id="@+id/fixObbOption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fix OBB"
+        android:textSize="14sp"
+        android:padding="6dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/button_select2"
+        android:textColor="@color/black"
+        android:drawableStart="@drawable/ic_obb"
+        android:drawablePadding="6dp" />
+</LinearLayout>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/dialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Your Game"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="10dp"
+        android:textColor="#03A9F4" />
+
+    <TextView
+        android:id="@+id/gameGl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PUBG Global"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_selector"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/gameKr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PUBG KR"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_selector"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/gameVn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PUBG VN"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_selector"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/gameTw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PUBG TW"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_selector"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/gameBgmi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BGMI"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_selector"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

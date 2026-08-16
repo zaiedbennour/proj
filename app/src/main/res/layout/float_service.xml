@@ -1,0 +1,311 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="start|end"
+    android:textAlignment="viewEnd"
+    tools:ignore="HardcodedText, UseSwitchCompatOrMaterialXml, UselessParent, TooManyViews">
+
+    <!-- Outer Horizontal Layout -->
+    <LinearLayout
+        android:id="@+id/layout_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Hidden Control Icon -->
+        <RelativeLayout
+            android:id="@+id/layout_icon_control_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/imageview_control"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_tumn" />
+        </RelativeLayout>
+
+        <!-- Main Floating Panel -->
+        <LinearLayout
+            android:id="@+id/layout_main_view"
+            android:layout_width="400dp"
+            android:layout_height="305dp"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <!-- Left Navigation Panel -->
+            <LinearLayout
+                android:layout_width="70dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_header">
+
+                <!-- ESP Tab -->
+                <LinearLayout
+                    android:id="@+id/navf1"
+                    android:layout_width="50dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+                    
+                    <View
+                        android:id="@+id/head1"
+                        android:layout_width="4dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:visibility="visible"
+                        android:background="@drawable/vertical_line_shape" />
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="30dp"
+                        android:text="Esp"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical" />
+                </LinearLayout>
+
+                <!-- Items Tab -->
+                <LinearLayout
+                    android:id="@+id/navf2"
+                    android:layout_width="50dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <View
+                        android:id="@+id/head2"
+                        android:layout_width="4dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:visibility="gone"
+                        android:background="@drawable/vertical_line_shape" />
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="30dp"
+                        android:text="Items"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical" />
+                </LinearLayout>
+
+                <!-- Cars Tab -->
+                <LinearLayout
+                    android:id="@+id/navf5"
+                    android:layout_width="50dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <View
+                        android:id="@+id/head5"
+                        android:layout_width="4dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:visibility="gone"
+                        android:background="@drawable/vertical_line_shape" />
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="30dp"
+                        android:text="Cars"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical" />
+                </LinearLayout>
+
+                <!-- Aim Tab -->
+                <LinearLayout
+                    android:id="@+id/navf3"
+                    android:layout_width="50dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <View
+                        android:id="@+id/head3"
+                        android:layout_width="4dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:visibility="gone"
+                        android:background="@drawable/vertical_line_shape" />
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="30dp"
+                        android:text="Aim"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical" />
+                </LinearLayout>
+
+                <!-- SDK Tab -->
+                <LinearLayout
+                    android:id="@+id/navf4"
+                    android:layout_width="50dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <View
+                        android:id="@+id/head4"
+                        android:layout_width="4dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:visibility="gone"
+                        android:background="@drawable/vertical_line_shape" />
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="30dp"
+                        android:text="Sdk"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical" />
+                </LinearLayout>
+
+                <!-- Hidden Skin Tab -->
+                <LinearLayout
+                    android:id="@+id/navf6"
+                    android:layout_width="50dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <View
+                        android:id="@+id/head6"
+                        android:layout_width="4dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:visibility="gone"
+                        android:background="@drawable/vertical_line_shape" />
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="30dp"
+                        android:text="Skin"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical" />
+                </LinearLayout>
+
+                <!-- Close Button -->
+                <ImageView
+                    android:id="@+id/layout_close_main_view"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="8dp"
+                    android:src="@drawable/baseline_close_24"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Right Side Content -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:background="@drawable/bg_float">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="8dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="8dp"
+                        android:orientation="vertical">
+
+                        <!-- ESP Panel -->
+                        <LinearLayout
+                            android:id="@+id/menuf1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical">
+                            <include layout="@layout/esp_visual" />
+                        </LinearLayout>
+
+                        <!-- Items Panel -->
+                        <LinearLayout
+                            android:id="@+id/menuf2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+                            <include layout="@layout/esp_inventory" />
+                        </LinearLayout>
+
+                        <!-- Aim Panel -->
+                        <LinearLayout
+                            android:id="@+id/menuf3"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+                            <include layout="@layout/esp_aimbot" />
+                        </LinearLayout>
+
+                        <!-- SDK Panel -->
+                        <LinearLayout
+                            android:id="@+id/menuf4"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+                            <include layout="@layout/esp_memory" />
+                        </LinearLayout>
+
+                        <!-- Skin Panel -->
+                        <LinearLayout
+                            android:id="@+id/menuf5"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+                            <include layout="@layout/esp_skin" />
+                        </LinearLayout>
+
+                        <!-- Optional: ViewPager if needed -->
+                        <!--
+                        <androidx.viewpager.widget.ViewPager
+                            android:id="@+id/viewPager"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent" />
+                        -->
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

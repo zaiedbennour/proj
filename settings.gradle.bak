@@ -1,0 +1,7 @@
+rootProject.name = "KENTOS LOADER"
+include(":app")
+
+include ':Bcore:black-hook'
+include ':Bcore:black-fake'
+include ':Bcore:android-mirror'
+include ':Bcore'
